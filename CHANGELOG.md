@@ -1,5 +1,10 @@
 
 # Changelog
+## 1.5.0 (28/JUN/2026)
+- Adds React Native JavaScript error reporting, capturing full stack traces and bundle metadata for both fatal and non-fatal errors.
+- Adds bridge APIs to report the JS bundle identity for source-map de-minification and to read the applied remote config.
+- Enriches crash events with a larger 40 KB stack trace, backed by the upgraded 1-0-2 app context schema.
+
 ## 1.4.0 (21/MAY/2026)
 - Adds automatic client ID synchronization to in-app WebViews via cookie and JS bridge, enabling unified user identity across native and web surfaces without developer code changes.
 - Upgraded the DiagnosticInfo schema version to 1-0-5
