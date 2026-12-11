@@ -1,5 +1,13 @@
 
 # Changelog
+## 1.7.0 (11/DEC/2026)
+- Updates the Diagnostic Info feature to have level based control, still disabled by default.
+
+## 1.6.0 (11/DEC/2026)
+- Introduces Intelligent Collection to optimize SSE & WebSocket data volume with Activation rules (Collect or Block) and filtering based on request URL attributes (hostname, path, scheme) or message payload attributes.
+- Supports WebSocket message stream tracking (open, close, send, message, error) and auto-collection of Server-Sent Events (SSE).
+- Requires [conviva-android-plugin:0.5.0](https://github.com/Conviva/conviva-android-plugin/releases/tag/v0.5.0)
+
 ## 1.5.0 (28/JUN/2026)
 - Adds React Native JavaScript error reporting, capturing full stack traces and bundle metadata for both fatal and non-fatal errors.
 - Adds bridge APIs to report the JS bundle identity for source-map de-minification and to read the applied remote config.
